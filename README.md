@@ -11,14 +11,6 @@ The Humanized AI Detector leverages advanced NLP techniques to classify text sam
 - **Comprehensive Evaluation**: Metrics, predictions, and model comparisons
 - **Production-Ready**: Modular architecture with logging and configuration management
 
-## 📊 Model Performance
-
-| Model | Accuracy | Macro F1 |
-|-------|----------|----------|
-| Logistic Regression (Baseline) | 93.48% | 0.9347 |
-| DeBERTa v3 | - | - |
-| LSTM | - | - |
-
 ## 🚀 Quick Start
 
 ### Prerequisites
