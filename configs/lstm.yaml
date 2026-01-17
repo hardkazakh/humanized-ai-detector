@@ -1,0 +1,29 @@
+experiment:
+  name: lstm
+  description: >
+    Bidirectional LSTM model for text classification.
+    Used as a neural baseline to compare against TF-IDF + LogReg.
+
+data:
+  train_path: data/interim/train_set.jsonl
+  test_path: data/interim/test_set.jsonl
+  text_column: clean_text
+  label_column: label
+
+tokenizer:
+  max_words: 10000        
+  max_len: 512            
+
+model:
+  embedding_dim: 256      
+
+training:
+  epochs: 5
+  batch_size: 32
+
+output:
+  dir: results/lstm
+  model_path: lstm_model.keras
+  preds_path: lstm_preds.csv
+
+seed: 42

@@ -1,0 +1,16 @@
+model:
+  preset: deberta_v3_base_en
+  num_classes: 3
+  sequence_length: 512
+  freeze_backbone: true
+  train_last_n_layers: 2
+
+training:
+  batch_size: 16
+  epochs: 1
+  learning_rate: 5e-5
+
+output:
+  dir: "results/deberta"
+  model_path: results/deberta/deberta_model.keras
+  preds_path: results/deberta/deberta_preds.csv

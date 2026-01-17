@@ -1,0 +1,8 @@
+path: data/raw/dataset.jsonl
+train_path: data/interim/train_set.jsonl
+test_path: data/interim/test_set.jsonl
+output_dir: data/interim
+text_col: text
+test_size: 0.2
+random_state: 42
+label_col: label
