@@ -1,6 +1,6 @@
 # Humanized AI Detector
 
-A state-of-the-art machine learning project for detecting whether text is humanly-written or AI-generated. This project implements multiple classification models including DeBERTa, LSTM, and Logistic Regression to accurately distinguish between human and AI-generated content.
+A machine learning project for detecting whether text is human-written or AI-generated. This project implements multiple classification models including DeBERTa, LSTM, and Logistic Regression to tell human and AI-generated content apart.
 
 ## 🎯 Project Overview
 
@@ -9,7 +9,7 @@ The Humanized AI Detector leverages advanced NLP techniques to classify text sam
 - **Data Preprocessing**: Text cleaning, normalization, and feature engineering
 - **Multiple Models**: DeBERTa (transformer-based), LSTM (recurrent), and Logistic Regression (baseline)
 - **Comprehensive Evaluation**: Metrics, predictions, and model comparisons
-- **Production-Ready**: Modular architecture with logging and configuration management
+- **Organized Code**: Modular architecture with logging and configuration management
 
 ## 🚀 Quick Start
 
@@ -44,7 +44,7 @@ humanized-ai-detector/
 │   └── lstm.yaml              # LSTM model configuration
 │
 ├── data/                       # Data directory
-│   ├── raw/                   # Original dataset
+│   ├── raw/                   # Original dataset (not included, add your own)
 │   │   └── dataset.jsonl      # Raw dataset in JSONL format
 │   └── interim/               # Preprocessed data
 │       ├── train_set.jsonl    # Training split
@@ -53,7 +53,7 @@ humanized-ai-detector/
 ├── notebooks/                  # Jupyter notebooks
 │   └── full_code.ipynb        # Complete implementation and analysis
 │
-├── results/                    # Model outputs and predictions
+├── results/                    # Model outputs (not included, created by training)
 │   ├── deberta/               # DeBERTa results
 │   │   ├── deberta_model.keras
 │   │   └── deberta_preds.csv
@@ -277,7 +277,6 @@ logger.error("Something went wrong")
 ### DeBERTa
 - **Decoding-enhanced BERT with Disentangled Attention**
 - Pre-trained on large-scale corpus
-- State-of-the-art performance on text classification tasks
 - Efficient fine-tuning with selective layer unfreezing
 
 ### Logistic Regression
